@@ -1,0 +1,35 @@
+# Java and Maven
+**/target/
+*.jar
+*.class
+
+# IntelliJ
+**/.idea/
+**/.run/
+*.iml
+
+# VS Code
+**/.vscode/
+
+# React
+**/node_modules/
+**/dist/
+
+# Environment variables
+**/.env
+**/.env.*
+!**/.env.example
+
+# Sensitive files
+*.pem
+*.key
+*.p12
+*.jks
+**/application-local.properties
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
